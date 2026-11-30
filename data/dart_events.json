@@ -1,6 +1,25 @@
 {
- "updated_at": "2026-11-30T16:14+09:00",
+ "updated_at": "2026-11-30T17:16+09:00",
  "events": [
+  {
+   "rcept_no": "20261130900981",
+   "rcept_dt": "20261130",
+   "first_seen": "2026-11-30T17:16+09:00",
+   "type": "merge",
+   "corp_name": "벡트로보틱스",
+   "corp_code": "01453944",
+   "stock_code": "457600",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]최대주주변경을수반하는주식양수도계약체결",
+   "filer": "벡트로보틱스",
+   "amended": true,
+   "krx": true,
+   "flags": [
+    "경영권 양수도"
+   ],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900981"
+  },
   {
    "rcept_no": "20261130900813",
    "rcept_dt": "20261130",
@@ -20,6 +39,40 @@
    ],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900813"
+  },
+  {
+   "rcept_no": "20261130001597",
+   "rcept_dt": "20261130",
+   "first_seen": "2026-11-30T17:16+09:00",
+   "type": "exchange",
+   "corp_name": "SK",
+   "corp_code": "00181712",
+   "stock_code": "034730",
+   "market": "KOSPI",
+   "report_nm": "주요사항보고서(주식교환ㆍ이전결정)",
+   "filer": "SK",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "Y",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001597"
+  },
+  {
+   "rcept_no": "20261130001542",
+   "rcept_dt": "20261130",
+   "first_seen": "2026-11-30T17:16+09:00",
+   "type": "rights",
+   "corp_name": "이렘",
+   "corp_code": "00116426",
+   "stock_code": "009730",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "이렘",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001542"
   },
   {
    "rcept_no": "20261130001452",
