@@ -1,6 +1,42 @@
 {
- "updated_at": "2026-11-30T15:06+09:00",
+ "updated_at": "2026-11-30T15:33+09:00",
  "events": [
+  {
+   "rcept_no": "20261130001349",
+   "rcept_dt": "20261130",
+   "first_seen": "2026-11-30T15:33+09:00",
+   "type": "rights",
+   "corp_name": "테라사이언스",
+   "corp_code": "00373021",
+   "stock_code": "073640",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "테라사이언스",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001349"
+  },
+  {
+   "rcept_no": "20261130001271",
+   "rcept_dt": "20261130",
+   "first_seen": "2026-11-30T15:33+09:00",
+   "type": "merge",
+   "corp_name": "HLB바이오스텝",
+   "corp_code": "01189438",
+   "stock_code": "278650",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(회사합병결정)",
+   "filer": "HLB바이오스텝",
+   "amended": false,
+   "krx": false,
+   "flags": [
+    "합병"
+   ],
+   "appraisal": "?",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001271"
+  },
   {
    "rcept_no": "20261130001259",
    "rcept_dt": "20261130",
