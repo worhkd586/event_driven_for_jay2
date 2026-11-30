@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-11-30T02:41+09:00",
+ "updated_at": "2026-11-30T11:22+09:00",
  "events": [
+  {
+   "rcept_no": "20261130000621",
+   "rcept_dt": "20261130",
+   "first_seen": "2026-11-30T11:22+09:00",
+   "type": "bonus",
+   "corp_name": "슈피겐코리아",
+   "corp_code": "00917861",
+   "stock_code": "192440",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(무상증자결정)",
+   "filer": "슈피겐코리아",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000621"
+  },
   {
    "rcept_no": "20261127900648",
    "rcept_dt": "20261127",
