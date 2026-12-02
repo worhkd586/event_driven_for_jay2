@@ -1,6 +1,25 @@
 {
- "updated_at": "2026-12-02T16:52+09:00",
+ "updated_at": "2026-12-02T17:05+09:00",
  "events": [
+  {
+   "rcept_no": "20261202000358",
+   "rcept_dt": "20261202",
+   "first_seen": "2026-12-02T17:05+09:00",
+   "type": "attach",
+   "corp_name": "엣지파운드리",
+   "corp_code": "00766106",
+   "stock_code": "105550",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]증권신고서(지분증권)",
+   "filer": "엣지파운드리",
+   "amended": true,
+   "krx": false,
+   "flags": [
+    "rights"
+   ],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000358"
+  },
   {
    "rcept_no": "20261202000305",
    "rcept_dt": "20261202",
