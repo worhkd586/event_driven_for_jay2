@@ -1,6 +1,25 @@
 {
- "updated_at": "2026-12-02T11:32+09:00",
+ "updated_at": "2026-12-02T15:08+09:00",
  "events": [
+  {
+   "rcept_no": "20261202000211",
+   "rcept_dt": "20261202",
+   "first_seen": "2026-12-02T15:08+09:00",
+   "type": "transfer",
+   "corp_name": "오르비텍",
+   "corp_code": "00297989",
+   "stock_code": "046120",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(영업양도결정)",
+   "filer": "오르비텍",
+   "amended": false,
+   "krx": false,
+   "flags": [
+    "영업양도"
+   ],
+   "appraisal": "Y",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000211"
+  },
   {
    "rcept_no": "20261202000086",
    "rcept_dt": "20261202",
