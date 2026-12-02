@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-12-02T15:08+09:00",
+ "updated_at": "2026-12-02T16:52+09:00",
  "events": [
+  {
+   "rcept_no": "20261202000305",
+   "rcept_dt": "20261202",
+   "first_seen": "2026-12-02T16:52+09:00",
+   "type": "exchange",
+   "corp_name": "원",
+   "corp_code": "01042429",
+   "stock_code": "205500",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(주식교환ㆍ이전결정)",
+   "filer": "원",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "Y",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000305"
+  },
   {
    "rcept_no": "20261202000211",
    "rcept_dt": "20261202",
