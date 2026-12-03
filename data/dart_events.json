@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T17:20+09:00",
+ "updated_at": "2026-12-03T17:48+09:00",
  "events": [
   {
    "rcept_no": "20261203900679",
@@ -19,6 +19,40 @@
    ],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900679"
+  },
+  {
+   "rcept_no": "20261203000473",
+   "rcept_dt": "20261203",
+   "first_seen": "2026-12-03T17:48+09:00",
+   "type": "rights",
+   "corp_name": "프롬바이오",
+   "corp_code": "01217865",
+   "stock_code": "377220",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "프롬바이오",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000473"
+  },
+  {
+   "rcept_no": "20261203000464",
+   "rcept_dt": "20261203",
+   "first_seen": "2026-12-03T17:48+09:00",
+   "type": "rights",
+   "corp_name": "큐리언트",
+   "corp_code": "01042650",
+   "stock_code": "115180",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "큐리언트",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000464"
   },
   {
    "rcept_no": "20261203000448",
