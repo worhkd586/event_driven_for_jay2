@@ -1,6 +1,25 @@
 {
- "updated_at": "2026-12-03T17:48+09:00",
+ "updated_at": "2026-12-03T18:01+09:00",
  "events": [
+  {
+   "rcept_no": "20261203900687",
+   "rcept_dt": "20261203",
+   "first_seen": "2026-12-03T18:01+09:00",
+   "type": "cancel",
+   "corp_name": "유진스팩10호",
+   "corp_code": "01787072",
+   "stock_code": "468760",
+   "market": "KOSDAQ",
+   "report_nm": "주권매매거래정지해제              (합병결정 철회)",
+   "filer": "코스닥시장본부",
+   "amended": false,
+   "krx": true,
+   "flags": [
+    "merge"
+   ],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900687"
+  },
   {
    "rcept_no": "20261203900679",
    "rcept_dt": "20261203",
