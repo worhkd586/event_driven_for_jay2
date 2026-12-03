@@ -1,6 +1,42 @@
 {
- "updated_at": "2026-12-03T15:05+09:00",
+ "updated_at": "2026-12-03T16:13+09:00",
  "events": [
+  {
+   "rcept_no": "20261203000342",
+   "rcept_dt": "20261203",
+   "first_seen": "2026-12-03T16:13+09:00",
+   "type": "attach",
+   "corp_name": "대동",
+   "corp_code": "00109286",
+   "stock_code": "000490",
+   "market": "KOSPI",
+   "report_nm": "[첨부정정]증권신고서(지분증권)",
+   "filer": "대동",
+   "amended": true,
+   "krx": false,
+   "flags": [
+    "rights"
+   ],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000342"
+  },
+  {
+   "rcept_no": "20261203000319",
+   "rcept_dt": "20261203",
+   "first_seen": "2026-12-03T16:13+09:00",
+   "type": "rights",
+   "corp_name": "디티앤씨알오",
+   "corp_code": "01437432",
+   "stock_code": "383930",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "디티앤씨알오",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000319"
+  },
   {
    "rcept_no": "20261203000230",
    "rcept_dt": "20261203",
