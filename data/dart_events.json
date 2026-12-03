@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-12-03T11:43+09:00",
+ "updated_at": "2026-12-03T13:04+09:00",
  "events": [
+  {
+   "rcept_no": "20261203000107",
+   "rcept_dt": "20261203",
+   "first_seen": "2026-12-03T13:04+09:00",
+   "type": "bonus",
+   "corp_name": "HLB이노베이션",
+   "corp_code": "00155586",
+   "stock_code": "024850",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(무상증자결정)",
+   "filer": "HLB이노베이션",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000107"
+  },
   {
    "rcept_no": "20261203000093",
    "rcept_dt": "20261203",
