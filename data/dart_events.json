@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T14:52+09:00",
+ "updated_at": "2026-12-03T15:05+09:00",
  "events": [
   {
    "rcept_no": "20261203000230",
@@ -17,7 +17,7 @@
    "flags": [
     "합병"
    ],
-   "appraisal": "?",
+   "appraisal": "Y",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000230"
   },
   {
@@ -36,7 +36,7 @@
    "flags": [
     "합병"
    ],
-   "appraisal": "?",
+   "appraisal": "Y",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000229"
   },
   {
