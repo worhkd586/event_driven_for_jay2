@@ -1,6 +1,40 @@
 {
- "updated_at": "2026-12-04T16:09+09:00",
+ "updated_at": "2026-12-04T16:51+09:00",
  "events": [
+  {
+   "rcept_no": "20261204000538",
+   "rcept_dt": "20261204",
+   "first_seen": "2026-12-04T16:51+09:00",
+   "type": "rights",
+   "corp_name": "KS인더스트리",
+   "corp_code": "00618410",
+   "stock_code": "101000",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "KS인더스트리",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000538"
+  },
+  {
+   "rcept_no": "20261204000532",
+   "rcept_dt": "20261204",
+   "first_seen": "2026-12-04T16:51+09:00",
+   "type": "rights",
+   "corp_name": "메디콕스",
+   "corp_code": "00356839",
+   "stock_code": "054180",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "메디콕스",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000532"
+  },
   {
    "rcept_no": "20261204000402",
    "rcept_dt": "20261204",
