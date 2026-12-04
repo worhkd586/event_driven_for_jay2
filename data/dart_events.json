@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-12-03T18:40+09:00",
+ "updated_at": "2026-12-04T13:44+09:00",
  "events": [
+  {
+   "rcept_no": "20261204000185",
+   "rcept_dt": "20261204",
+   "first_seen": "2026-12-04T13:44+09:00",
+   "type": "rights",
+   "corp_name": "씨티알모빌리티",
+   "corp_code": "00450010",
+   "stock_code": "308170",
+   "market": "KOSPI",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "씨티알모빌리티",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000185"
+  },
   {
    "rcept_no": "20261203900822",
    "rcept_dt": "20261203",
@@ -19192,123 +19209,6 @@
    "flags": [],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260806000006"
-  },
-  {
-   "rcept_no": "20260805900728",
-   "rcept_dt": "20260805",
-   "first_seen": "2026-10-23T11:07+09:00",
-   "type": "cancel",
-   "corp_name": "썸에이지",
-   "corp_code": "01049422",
-   "stock_code": "208640",
-   "market": "KOSDAQ",
-   "report_nm": "기타주요경영사항              (유상증자결정(주주배정 후 실권주 일반공모) 철회)",
-   "filer": "썸에이지",
-   "amended": false,
-   "krx": true,
-   "flags": [
-    "rights"
-   ],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260805900728"
-  },
-  {
-   "rcept_no": "20260805000454",
-   "rcept_dt": "20260805",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "rights",
-   "corp_name": "썸에이지",
-   "corp_code": "01049422",
-   "stock_code": "208640",
-   "market": "KOSDAQ",
-   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-   "filer": "썸에이지",
-   "amended": true,
-   "flags": [],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260805000454"
-  },
-  {
-   "rcept_no": "20260805000307",
-   "rcept_dt": "20260805",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "rights",
-   "corp_name": "유티아이",
-   "corp_code": "00961774",
-   "stock_code": "179900",
-   "market": "KOSDAQ",
-   "report_nm": "주요사항보고서(유상증자결정)",
-   "filer": "유티아이",
-   "amended": false,
-   "flags": [],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260805000307"
-  },
-  {
-   "rcept_no": "20260805000304",
-   "rcept_dt": "20260805",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "rights",
-   "corp_name": "아이큐어",
-   "corp_code": "00554352",
-   "stock_code": "175250",
-   "market": "KOSDAQ",
-   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-   "filer": "아이큐어",
-   "amended": true,
-   "flags": [],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260805000304"
-  },
-  {
-   "rcept_no": "20260805000297",
-   "rcept_dt": "20260805",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "transfer",
-   "corp_name": "주성코퍼레이션",
-   "corp_code": "00753643",
-   "stock_code": "109070",
-   "market": "KOSPI",
-   "report_nm": "[기재정정]주요사항보고서(영업양수결정)",
-   "filer": "주성코퍼레이션",
-   "amended": true,
-   "flags": [
-    "영업양수"
-   ],
-   "appraisal": "Y",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260805000297"
-  },
-  {
-   "rcept_no": "20260805000276",
-   "rcept_dt": "20260805",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "rights",
-   "corp_name": "주성코퍼레이션",
-   "corp_code": "00753643",
-   "stock_code": "109070",
-   "market": "KOSPI",
-   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-   "filer": "주성코퍼레이션",
-   "amended": true,
-   "flags": [],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260805000276"
-  },
-  {
-   "rcept_no": "20260804000549",
-   "rcept_dt": "20260805",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "rights",
-   "corp_name": "진원생명과학",
-   "corp_code": "00118521",
-   "stock_code": "011000",
-   "market": "KOSPI",
-   "report_nm": "주요사항보고서(유상증자결정)",
-   "filer": "진원생명과학",
-   "amended": false,
-   "flags": [],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260804000549"
   }
  ]
 }
