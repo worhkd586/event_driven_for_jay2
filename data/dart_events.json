@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-12-04T14:39+09:00",
+ "updated_at": "2026-12-04T16:09+09:00",
  "events": [
+  {
+   "rcept_no": "20261204000402",
+   "rcept_dt": "20261204",
+   "first_seen": "2026-12-04T16:09+09:00",
+   "type": "rights",
+   "corp_name": "에이프로젠바이오로직스",
+   "corp_code": "00101044",
+   "stock_code": "003060",
+   "market": "KOSPI",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "에이프로젠바이오로직스",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000402"
+  },
   {
    "rcept_no": "20261204000219",
    "rcept_dt": "20261204",
