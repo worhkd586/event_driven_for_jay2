@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T17:33+09:00",
+ "updated_at": "2026-12-04T18:28+09:00",
  "events": [
   {
    "rcept_no": "20261204000600",
@@ -19,6 +19,57 @@
    ],
    "appraisal": "Y",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000600"
+  },
+  {
+   "rcept_no": "20261204000597",
+   "rcept_dt": "20261204",
+   "first_seen": "2026-12-04T18:28+09:00",
+   "type": "rights",
+   "corp_name": "서울전자통신",
+   "corp_code": "00130587",
+   "stock_code": "027040",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "서울전자통신",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000597"
+  },
+  {
+   "rcept_no": "20261204000594",
+   "rcept_dt": "20261204",
+   "first_seen": "2026-12-04T18:28+09:00",
+   "type": "rights",
+   "corp_name": "서울전자통신",
+   "corp_code": "00130587",
+   "stock_code": "027040",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "서울전자통신",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000594"
+  },
+  {
+   "rcept_no": "20261204000571",
+   "rcept_dt": "20261204",
+   "first_seen": "2026-12-04T18:28+09:00",
+   "type": "rights",
+   "corp_name": "서울전자통신",
+   "corp_code": "00130587",
+   "stock_code": "027040",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "서울전자통신",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000571"
   },
   {
    "rcept_no": "20261204000538",
