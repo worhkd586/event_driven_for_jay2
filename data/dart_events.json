@@ -1,6 +1,25 @@
 {
- "updated_at": "2026-12-07T17:32+09:00",
+ "updated_at": "2026-12-07T17:45+09:00",
  "events": [
+  {
+   "rcept_no": "20261207900866",
+   "rcept_dt": "20261207",
+   "first_seen": "2026-12-07T17:45+09:00",
+   "type": "cancel",
+   "corp_name": "프롬바이오",
+   "corp_code": "01217865",
+   "stock_code": "377220",
+   "market": "KOSDAQ",
+   "report_nm": "기타주요경영사항              (일반공모증자(소액공모) 유상증자 결정 철회)",
+   "filer": "프롬바이오",
+   "amended": false,
+   "krx": true,
+   "flags": [
+    "rights"
+   ],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900866"
+  },
   {
    "rcept_no": "20261207900723",
    "rcept_dt": "20261207",
@@ -21,6 +40,40 @@
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900723"
   },
   {
+   "rcept_no": "20261207000436",
+   "rcept_dt": "20261207",
+   "first_seen": "2026-12-07T17:45+09:00",
+   "type": "rights",
+   "corp_name": "프롬바이오",
+   "corp_code": "01217865",
+   "stock_code": "377220",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "프롬바이오",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000436"
+  },
+  {
+   "rcept_no": "20261207000433",
+   "rcept_dt": "20261207",
+   "first_seen": "2026-12-07T17:45+09:00",
+   "type": "rights",
+   "corp_name": "폴라리스AI",
+   "corp_code": "00369213",
+   "stock_code": "039980",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "폴라리스AI",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000433"
+  },
+  {
    "rcept_no": "20261207000423",
    "rcept_dt": "20261207",
    "first_seen": "2026-12-07T17:32+09:00",
@@ -34,9 +87,10 @@
    "amended": true,
    "krx": false,
    "flags": [
-    "합병"
+    "합병",
+    "소규모합병"
    ],
-   "appraisal": "?",
+   "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000423"
   },
   {
