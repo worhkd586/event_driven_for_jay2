@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T17:04+09:00",
+ "updated_at": "2026-12-07T17:19+09:00",
  "events": [
   {
    "rcept_no": "20261207900723",
@@ -19,6 +19,59 @@
    ],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900723"
+  },
+  {
+   "rcept_no": "20261207000420",
+   "rcept_dt": "20261207",
+   "first_seen": "2026-12-07T17:19+09:00",
+   "type": "tender",
+   "corp_name": "롯데렌탈",
+   "corp_code": "00545716",
+   "stock_code": "089860",
+   "market": "KOSPI",
+   "report_nm": "공개매수결과보고서",
+   "filer": "렉시콘코리아홀드코",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000420"
+  },
+  {
+   "rcept_no": "20261207000391",
+   "rcept_dt": "20261207",
+   "first_seen": "2026-12-07T17:19+09:00",
+   "type": "rights",
+   "corp_name": "셀리드",
+   "corp_code": "01235296",
+   "stock_code": "299660",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "셀리드",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000391"
+  },
+  {
+   "rcept_no": "20261207000380",
+   "rcept_dt": "20261207",
+   "first_seen": "2026-12-07T17:19+09:00",
+   "type": "merge",
+   "corp_name": "메디포스트",
+   "corp_code": "00453929",
+   "stock_code": "078160",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(회사합병결정)",
+   "filer": "메디포스트",
+   "amended": false,
+   "krx": false,
+   "flags": [
+    "합병"
+   ],
+   "appraisal": "?",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000380"
   },
   {
    "rcept_no": "20261207000337",
