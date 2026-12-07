@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T17:19+09:00",
+ "updated_at": "2026-12-07T17:32+09:00",
  "events": [
   {
    "rcept_no": "20261207900723",
@@ -21,6 +21,45 @@
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900723"
   },
   {
+   "rcept_no": "20261207000423",
+   "rcept_dt": "20261207",
+   "first_seen": "2026-12-07T17:32+09:00",
+   "type": "merge",
+   "corp_name": "알테오젠",
+   "corp_code": "00989619",
+   "stock_code": "196170",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
+   "filer": "알테오젠",
+   "amended": true,
+   "krx": false,
+   "flags": [
+    "합병"
+   ],
+   "appraisal": "?",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000423"
+  },
+  {
+   "rcept_no": "20261207000421",
+   "rcept_dt": "20261207",
+   "first_seen": "2026-12-07T17:32+09:00",
+   "type": "merge",
+   "corp_name": "성호전자",
+   "corp_code": "00317210",
+   "stock_code": "043260",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(회사합병결정)",
+   "filer": "성호전자",
+   "amended": false,
+   "krx": false,
+   "flags": [
+    "합병",
+    "소규모합병"
+   ],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000421"
+  },
+  {
    "rcept_no": "20261207000420",
    "rcept_dt": "20261207",
    "first_seen": "2026-12-07T17:19+09:00",
@@ -36,6 +75,66 @@
    "flags": [],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000420"
+  },
+  {
+   "rcept_no": "20261207000413",
+   "rcept_dt": "20261207",
+   "first_seen": "2026-12-07T17:32+09:00",
+   "type": "merge",
+   "corp_name": "성호전자",
+   "corp_code": "00317210",
+   "stock_code": "043260",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(회사합병결정)",
+   "filer": "성호전자",
+   "amended": false,
+   "krx": false,
+   "flags": [
+    "합병",
+    "소규모합병"
+   ],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000413"
+  },
+  {
+   "rcept_no": "20261207000406",
+   "rcept_dt": "20261207",
+   "first_seen": "2026-12-07T17:32+09:00",
+   "type": "merge",
+   "corp_name": "성호전자",
+   "corp_code": "00317210",
+   "stock_code": "043260",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(회사합병결정)",
+   "filer": "성호전자",
+   "amended": false,
+   "krx": false,
+   "flags": [
+    "합병",
+    "소규모합병"
+   ],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000406"
+  },
+  {
+   "rcept_no": "20261207000398",
+   "rcept_dt": "20261207",
+   "first_seen": "2026-12-07T17:32+09:00",
+   "type": "merge",
+   "corp_name": "성호전자",
+   "corp_code": "00317210",
+   "stock_code": "043260",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(회사합병결정)",
+   "filer": "성호전자",
+   "amended": false,
+   "krx": false,
+   "flags": [
+    "합병",
+    "소규모합병"
+   ],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000398"
   },
   {
    "rcept_no": "20261207000391",
@@ -68,9 +167,10 @@
    "amended": false,
    "krx": false,
    "flags": [
-    "합병"
+    "합병",
+    "소규모합병"
    ],
-   "appraisal": "?",
+   "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000380"
   },
   {
