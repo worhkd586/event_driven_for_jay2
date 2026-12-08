@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-12-08T17:09+09:00",
+ "updated_at": "2026-12-08T17:23+09:00",
  "events": [
+  {
+   "rcept_no": "20261208000313",
+   "rcept_dt": "20261208",
+   "first_seen": "2026-12-08T17:23+09:00",
+   "type": "rights",
+   "corp_name": "아이진",
+   "corp_code": "00945457",
+   "stock_code": "185490",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "아이진",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000313"
+  },
   {
    "rcept_no": "20261208000297",
    "rcept_dt": "20261208",
