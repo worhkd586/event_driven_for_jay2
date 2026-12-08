@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-12-08T10:42+09:00",
+ "updated_at": "2026-12-08T11:23+09:00",
  "events": [
+  {
+   "rcept_no": "20261208000082",
+   "rcept_dt": "20261208",
+   "first_seen": "2026-12-08T11:23+09:00",
+   "type": "bonus",
+   "corp_name": "케이피항공산업",
+   "corp_code": "01101254",
+   "stock_code": "288180",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(무상증자결정)",
+   "filer": "케이피항공산업",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000082"
+  },
   {
    "rcept_no": "20261208000041",
    "rcept_dt": "20261208",
