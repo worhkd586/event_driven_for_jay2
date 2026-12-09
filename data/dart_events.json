@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-12-09T13:59+09:00",
+ "updated_at": "2026-12-09T16:41+09:00",
  "events": [
+  {
+   "rcept_no": "20261209000390",
+   "rcept_dt": "20261209",
+   "first_seen": "2026-12-09T16:41+09:00",
+   "type": "rights",
+   "corp_name": "다보링크",
+   "corp_code": "01416642",
+   "stock_code": "340360",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "다보링크",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000390"
+  },
   {
    "rcept_no": "20261209000166",
    "rcept_dt": "20261209",
