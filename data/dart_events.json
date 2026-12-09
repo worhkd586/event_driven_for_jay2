@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-12-08T17:37+09:00",
+ "updated_at": "2026-12-09T10:49+09:00",
  "events": [
+  {
+   "rcept_no": "20261209000047",
+   "rcept_dt": "20261209",
+   "first_seen": "2026-12-09T10:49+09:00",
+   "type": "rights",
+   "corp_name": "코오롱티슈진",
+   "corp_code": "01245062",
+   "stock_code": "950160",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "코오롱티슈진",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000047"
+  },
   {
    "rcept_no": "20261208000352",
    "rcept_dt": "20261208",
@@ -19336,179 +19353,6 @@
    ],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260811000009"
-  },
-  {
-   "rcept_no": "20260810900899",
-   "rcept_dt": "20260810",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "merge",
-   "corp_name": "레이",
-   "corp_code": "00828761",
-   "stock_code": "228670",
-   "market": "KOSDAQ",
-   "report_nm": "[기재정정]최대주주변경을수반하는주식양수도계약체결",
-   "filer": "레이",
-   "amended": true,
-   "flags": [
-    "경영권 양수도"
-   ],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260810900899"
-  },
-  {
-   "rcept_no": "20260810900896",
-   "rcept_dt": "20260810",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "merge",
-   "corp_name": "레이",
-   "corp_code": "00828761",
-   "stock_code": "228670",
-   "market": "KOSDAQ",
-   "report_nm": "최대주주변경을수반하는주식양수도계약체결",
-   "filer": "레이",
-   "amended": false,
-   "flags": [
-    "경영권 양수도"
-   ],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260810900896"
-  },
-  {
-   "rcept_no": "20260810000728",
-   "rcept_dt": "20260810",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "rights",
-   "corp_name": "삼보산업",
-   "corp_code": "00125822",
-   "stock_code": "009620",
-   "market": "KOSDAQ",
-   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-   "filer": "삼보산업",
-   "amended": true,
-   "flags": [],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260810000728"
-  },
-  {
-   "rcept_no": "20260810000699",
-   "rcept_dt": "20260810",
-   "first_seen": "2026-10-26T14:24+09:00",
-   "type": "attach",
-   "corp_name": "SK디앤디",
-   "corp_code": "00508344",
-   "stock_code": "210980",
-   "market": "KOSPI",
-   "report_nm": "[기재정정]증권신고서(지분증권)",
-   "filer": "SK디앤디",
-   "amended": true,
-   "krx": false,
-   "flags": [
-    "rights"
-   ],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260810000699"
-  },
-  {
-   "rcept_no": "20260810000559",
-   "rcept_dt": "20260810",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "merge",
-   "corp_name": "HLB글로벌",
-   "corp_code": "00169048",
-   "stock_code": "003580",
-   "market": "KOSPI",
-   "report_nm": "[첨부정정]주요사항보고서(회사합병결정)",
-   "filer": "HLB글로벌",
-   "amended": true,
-   "flags": [
-    "합병",
-    "소규모합병"
-   ],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260810000559"
-  },
-  {
-   "rcept_no": "20260810000482",
-   "rcept_dt": "20260810",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "merge",
-   "corp_name": "금호석유화학",
-   "corp_code": "00106368",
-   "stock_code": "011780",
-   "market": "KOSPI",
-   "report_nm": "주요사항보고서(회사합병결정)",
-   "filer": "금호석유화학",
-   "amended": false,
-   "flags": [
-    "합병",
-    "소규모합병"
-   ],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260810000482"
-  },
-  {
-   "rcept_no": "20260810000223",
-   "rcept_dt": "20260810",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "rights",
-   "corp_name": "진원생명과학",
-   "corp_code": "00118521",
-   "stock_code": "011000",
-   "market": "KOSPI",
-   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-   "filer": "진원생명과학",
-   "amended": true,
-   "flags": [],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260810000223"
-  },
-  {
-   "rcept_no": "20260810000220",
-   "rcept_dt": "20260810",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "rights",
-   "corp_name": "시선AI",
-   "corp_code": "01315042",
-   "stock_code": "340810",
-   "market": "KOSDAQ",
-   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-   "filer": "시선AI",
-   "amended": true,
-   "flags": [],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260810000220"
-  },
-  {
-   "rcept_no": "20260810000016",
-   "rcept_dt": "20260810",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "tender",
-   "corp_name": "골프존홀딩스",
-   "corp_code": "00674498",
-   "stock_code": "121440",
-   "market": "KOSDAQ",
-   "report_nm": "공개매수신고서",
-   "filer": "에스제이투자홀딩스",
-   "amended": false,
-   "flags": [],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260810000016"
-  },
-  {
-   "rcept_no": "20260807000794",
-   "rcept_dt": "20260810",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "rights",
-   "corp_name": "엠엑스로보틱스",
-   "corp_code": "00137915",
-   "stock_code": "007820",
-   "market": "KOSDAQ",
-   "report_nm": "주요사항보고서(유상증자결정)",
-   "filer": "엠엑스로보틱스",
-   "amended": false,
-   "flags": [],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260807000794"
   }
  ]
 }
