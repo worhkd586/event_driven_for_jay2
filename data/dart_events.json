@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T16:32+09:00",
+ "updated_at": "2026-12-10T16:45+09:00",
  "events": [
   {
    "rcept_no": "20261210800586",
@@ -19,6 +19,23 @@
    ],
    "appraisal": "Y",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800586"
+  },
+  {
+   "rcept_no": "20261210000610",
+   "rcept_dt": "20261210",
+   "first_seen": "2026-12-10T16:45+09:00",
+   "type": "rights",
+   "corp_name": "더코디",
+   "corp_code": "00530413",
+   "stock_code": "224060",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "더코디",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000610"
   },
   {
    "rcept_no": "20261210000547",
