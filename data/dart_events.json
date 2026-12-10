@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T16:45+09:00",
+ "updated_at": "2026-12-10T16:58+09:00",
  "events": [
   {
    "rcept_no": "20261210800586",
@@ -21,6 +21,23 @@
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800586"
   },
   {
+   "rcept_no": "20261210000619",
+   "rcept_dt": "20261210",
+   "first_seen": "2026-12-10T16:58+09:00",
+   "type": "rights",
+   "corp_name": "포톤",
+   "corp_code": "01047707",
+   "stock_code": "208710",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "포톤",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000619"
+  },
+  {
    "rcept_no": "20261210000610",
    "rcept_dt": "20261210",
    "first_seen": "2026-12-10T16:45+09:00",
@@ -36,6 +53,23 @@
    "flags": [],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000610"
+  },
+  {
+   "rcept_no": "20261210000604",
+   "rcept_dt": "20261210",
+   "first_seen": "2026-12-10T16:58+09:00",
+   "type": "exchange",
+   "corp_name": "SK",
+   "corp_code": "00181712",
+   "stock_code": "034730",
+   "market": "KOSPI",
+   "report_nm": "[기재정정]주요사항보고서(주식교환ㆍ이전결정)",
+   "filer": "SK",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "Y",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000604"
   },
   {
    "rcept_no": "20261210000547",
