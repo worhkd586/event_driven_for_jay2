@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T17:39+09:00",
+ "updated_at": "2026-12-10T17:53+09:00",
  "events": [
   {
    "rcept_no": "20261210900833",
@@ -38,6 +38,23 @@
    ],
    "appraisal": "Y",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800586"
+  },
+  {
+   "rcept_no": "20261210000755",
+   "rcept_dt": "20261210",
+   "first_seen": "2026-12-10T17:53+09:00",
+   "type": "rights",
+   "corp_name": "MSDI",
+   "corp_code": "00615723",
+   "stock_code": "123010",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "MSDI",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000755"
   },
   {
    "rcept_no": "20261210000717",
