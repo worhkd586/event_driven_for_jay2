@@ -1,6 +1,25 @@
 {
- "updated_at": "2026-12-10T15:10+09:00",
+ "updated_at": "2026-12-10T15:49+09:00",
  "events": [
+  {
+   "rcept_no": "20261210800586",
+   "rcept_dt": "20261210",
+   "first_seen": "2026-12-10T15:49+09:00",
+   "type": "transfer",
+   "corp_name": "현대위아",
+   "corp_code": "00106623",
+   "stock_code": "011210",
+   "market": "KOSPI",
+   "report_nm": "[기재정정]영업양도결정",
+   "filer": "현대위아",
+   "amended": true,
+   "krx": true,
+   "flags": [
+    "영업양도"
+   ],
+   "appraisal": "Y",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800586"
+  },
   {
    "rcept_no": "20261210000390",
    "rcept_dt": "20261210",
