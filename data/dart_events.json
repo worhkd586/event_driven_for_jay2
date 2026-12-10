@@ -1,6 +1,25 @@
 {
- "updated_at": "2026-12-10T11:30+09:00",
+ "updated_at": "2026-12-10T14:14+09:00",
  "events": [
+  {
+   "rcept_no": "20261210000321",
+   "rcept_dt": "20261210",
+   "first_seen": "2026-12-10T14:14+09:00",
+   "type": "attach",
+   "corp_name": "한솔아이원스",
+   "corp_code": "00625942",
+   "stock_code": "114810",
+   "market": "KOSDAQ",
+   "report_nm": "[발행조건확정]증권신고서(지분증권)",
+   "filer": "한솔아이원스",
+   "amended": true,
+   "krx": false,
+   "flags": [
+    "rights"
+   ],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000321"
+  },
   {
    "rcept_no": "20261210000176",
    "rcept_dt": "20261210",
