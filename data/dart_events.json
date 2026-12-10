@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T15:49+09:00",
+ "updated_at": "2026-12-10T16:32+09:00",
  "events": [
   {
    "rcept_no": "20261210800586",
@@ -19,6 +19,57 @@
    ],
    "appraisal": "Y",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800586"
+  },
+  {
+   "rcept_no": "20261210000547",
+   "rcept_dt": "20261210",
+   "first_seen": "2026-12-10T16:32+09:00",
+   "type": "rights",
+   "corp_name": "케이쓰리아이",
+   "corp_code": "01689266",
+   "stock_code": "431190",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "케이쓰리아이",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000547"
+  },
+  {
+   "rcept_no": "20261210000536",
+   "rcept_dt": "20261210",
+   "first_seen": "2026-12-10T16:32+09:00",
+   "type": "rights",
+   "corp_name": "테라사이언스",
+   "corp_code": "00373021",
+   "stock_code": "073640",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "테라사이언스",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000536"
+  },
+  {
+   "rcept_no": "20261210000528",
+   "rcept_dt": "20261210",
+   "first_seen": "2026-12-10T16:32+09:00",
+   "type": "rights",
+   "corp_name": "이엠앤아이",
+   "corp_code": "00475718",
+   "stock_code": "083470",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "이엠앤아이",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000528"
   },
   {
    "rcept_no": "20261210000390",
