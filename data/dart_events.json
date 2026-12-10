@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-12-10T18:20+09:00",
+ "updated_at": "2026-12-11T07:54+09:00",
  "events": [
+  {
+   "rcept_no": "20261211000003",
+   "rcept_dt": "20261211",
+   "first_seen": "2026-12-11T07:54+09:00",
+   "type": "rights",
+   "corp_name": "아미코젠",
+   "corp_code": "00545734",
+   "stock_code": "092040",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "아미코젠",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000003"
+  },
   {
    "rcept_no": "20261210901008",
    "rcept_dt": "20261210",
@@ -19407,42 +19424,6 @@
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260813001160"
   },
   {
-   "rcept_no": "20260812900459",
-   "rcept_dt": "20260812",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "merge",
-   "corp_name": "루멘스바이오스",
-   "corp_code": "00406329",
-   "stock_code": "038060",
-   "market": "KOSDAQ",
-   "report_nm": "최대주주변경을수반하는주식양수도계약체결",
-   "filer": "루멘스바이오스",
-   "amended": false,
-   "flags": [
-    "경영권 양수도"
-   ],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260812900459"
-  },
-  {
-   "rcept_no": "20260812900329",
-   "rcept_dt": "20260812",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "merge",
-   "corp_name": "광진실업",
-   "corp_code": "00104120",
-   "stock_code": "026910",
-   "market": "KOSDAQ",
-   "report_nm": "[기재정정]최대주주변경을수반하는주식양수도계약체결",
-   "filer": "광진실업",
-   "amended": true,
-   "flags": [
-    "경영권 양수도"
-   ],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260812900329"
-  },
-  {
    "rcept_no": "20260812000890",
    "rcept_dt": "20260813",
    "first_seen": "2026-10-19T14:41+09:00",
@@ -19457,121 +19438,6 @@
    "flags": [],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260812000890"
-  },
-  {
-   "rcept_no": "20260812000807",
-   "rcept_dt": "20260812",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "rights",
-   "corp_name": "아이큐어",
-   "corp_code": "00554352",
-   "stock_code": "175250",
-   "market": "KOSDAQ",
-   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-   "filer": "아이큐어",
-   "amended": true,
-   "flags": [],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260812000807"
-  },
-  {
-   "rcept_no": "20260812000794",
-   "rcept_dt": "20260812",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "rights",
-   "corp_name": "헝셩그룹",
-   "corp_code": "01160512",
-   "stock_code": "900270",
-   "market": "KOSDAQ",
-   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-   "filer": "헝셩그룹",
-   "amended": true,
-   "flags": [],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260812000794"
-  },
-  {
-   "rcept_no": "20260812000656",
-   "rcept_dt": "20260812",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "merge",
-   "corp_name": "금호석유화학",
-   "corp_code": "00106368",
-   "stock_code": "011780",
-   "market": "KOSPI",
-   "report_nm": "[첨부정정]주요사항보고서(회사합병결정)",
-   "filer": "금호석유화학",
-   "amended": true,
-   "flags": [
-    "합병",
-    "소규모합병"
-   ],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260812000656"
-  },
-  {
-   "rcept_no": "20260812000624",
-   "rcept_dt": "20260812",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "bonus",
-   "corp_name": "비비안",
-   "corp_code": "00107677",
-   "stock_code": "002070",
-   "market": "KOSPI",
-   "report_nm": "[기재정정]주요사항보고서(무상증자결정)",
-   "filer": "비비안",
-   "amended": true,
-   "flags": [],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260812000624"
-  },
-  {
-   "rcept_no": "20260812000589",
-   "rcept_dt": "20260812",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "rights",
-   "corp_name": "빅텐츠",
-   "corp_code": "00550082",
-   "stock_code": "210120",
-   "market": "KOSDAQ",
-   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-   "filer": "빅텐츠",
-   "amended": true,
-   "flags": [],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260812000589"
-  },
-  {
-   "rcept_no": "20260812000426",
-   "rcept_dt": "20260812",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "rights",
-   "corp_name": "대동금속",
-   "corp_code": "00191287",
-   "stock_code": "020400",
-   "market": "KOSDAQ",
-   "report_nm": "주요사항보고서(유상증자결정)",
-   "filer": "대동금속",
-   "amended": false,
-   "flags": [],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260812000426"
-  },
-  {
-   "rcept_no": "20260812000403",
-   "rcept_dt": "20260812",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "rights",
-   "corp_name": "광진실업",
-   "corp_code": "00104120",
-   "stock_code": "026910",
-   "market": "KOSDAQ",
-   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-   "filer": "광진실업",
-   "amended": true,
-   "flags": [],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260812000403"
   }
  ]
 }
