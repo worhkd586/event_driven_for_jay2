@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T17:38+09:00",
+ "updated_at": "2026-12-11T17:53+09:00",
  "events": [
   {
    "rcept_no": "20261211900935",
@@ -53,6 +53,23 @@
    "flags": [],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000600"
+  },
+  {
+   "rcept_no": "20261211000592",
+   "rcept_dt": "20261211",
+   "first_seen": "2026-12-11T17:53+09:00",
+   "type": "rights",
+   "corp_name": "신테카바이오",
+   "corp_code": "01344336",
+   "stock_code": "226330",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "신테카바이오",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000592"
   },
   {
    "rcept_no": "20261211000560",
