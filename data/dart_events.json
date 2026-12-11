@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T17:53+09:00",
+ "updated_at": "2026-12-11T18:21+09:00",
  "events": [
   {
    "rcept_no": "20261211900935",
@@ -19,6 +19,23 @@
    ],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900935"
+  },
+  {
+   "rcept_no": "20261211000692",
+   "rcept_dt": "20261211",
+   "first_seen": "2026-12-11T18:21+09:00",
+   "type": "rights",
+   "corp_name": "TS트릴리온",
+   "corp_code": "01353024",
+   "stock_code": "317240",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "TS트릴리온",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000692"
   },
   {
    "rcept_no": "20261211000643",
