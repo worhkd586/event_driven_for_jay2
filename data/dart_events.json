@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-12-11T09:28+09:00",
+ "updated_at": "2026-12-11T14:25+09:00",
  "events": [
+  {
+   "rcept_no": "20261211000281",
+   "rcept_dt": "20261211",
+   "first_seen": "2026-12-11T14:25+09:00",
+   "type": "rights",
+   "corp_name": "제일엠앤에스",
+   "corp_code": "00528791",
+   "stock_code": "412540",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "제일엠앤에스",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000281"
+  },
   {
    "rcept_no": "20261211000003",
    "rcept_dt": "20261211",
