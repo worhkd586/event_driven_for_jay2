@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T16:56+09:00",
+ "updated_at": "2026-12-11T17:25+09:00",
  "events": [
   {
    "rcept_no": "20261211900935",
@@ -19,6 +19,43 @@
    ],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900935"
+  },
+  {
+   "rcept_no": "20261211000560",
+   "rcept_dt": "20261211",
+   "first_seen": "2026-12-11T17:25+09:00",
+   "type": "merge",
+   "corp_name": "KX",
+   "corp_code": "00657987",
+   "stock_code": "122450",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(회사합병결정)",
+   "filer": "KX",
+   "amended": false,
+   "krx": false,
+   "flags": [
+    "합병",
+    "소규모합병"
+   ],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000560"
+  },
+  {
+   "rcept_no": "20261211000557",
+   "rcept_dt": "20261211",
+   "first_seen": "2026-12-11T17:25+09:00",
+   "type": "rights",
+   "corp_name": "아이티엠반도체",
+   "corp_code": "00579980",
+   "stock_code": "084850",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "아이티엠반도체",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000557"
   },
   {
    "rcept_no": "20261211000521",
