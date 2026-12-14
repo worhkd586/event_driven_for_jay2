@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-12-14T14:37+09:00",
+ "updated_at": "2026-12-14T15:46+09:00",
  "events": [
+  {
+   "rcept_no": "20261214000270",
+   "rcept_dt": "20261214",
+   "first_seen": "2026-12-14T15:46+09:00",
+   "type": "rights",
+   "corp_name": "유디엠텍",
+   "corp_code": "01498576",
+   "stock_code": "389680",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "유디엠텍",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000270"
+  },
   {
    "rcept_no": "20261214000213",
    "rcept_dt": "20261214",
