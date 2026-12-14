@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-12-14T16:27+09:00",
+ "updated_at": "2026-12-14T17:20+09:00",
  "events": [
+  {
+   "rcept_no": "20261214000390",
+   "rcept_dt": "20261214",
+   "first_seen": "2026-12-14T17:20+09:00",
+   "type": "rights",
+   "corp_name": "KD",
+   "corp_code": "00111218",
+   "stock_code": "044180",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "KD",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000390"
+  },
   {
    "rcept_no": "20261214000318",
    "rcept_dt": "20261214",
