@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T17:04+09:00",
+ "updated_at": "2026-12-15T17:32+09:00",
  "events": [
   {
    "rcept_no": "20261215901396",
@@ -19,6 +19,40 @@
    ],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901396"
+  },
+  {
+   "rcept_no": "20261215000452",
+   "rcept_dt": "20261215",
+   "first_seen": "2026-12-15T17:32+09:00",
+   "type": "rights",
+   "corp_name": "올릭스",
+   "corp_code": "01113718",
+   "stock_code": "226950",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "올릭스",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000452"
+  },
+  {
+   "rcept_no": "20261215000446",
+   "rcept_dt": "20261215",
+   "first_seen": "2026-12-15T17:32+09:00",
+   "type": "rights",
+   "corp_name": "올릭스",
+   "corp_code": "01113718",
+   "stock_code": "226950",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "올릭스",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000446"
   },
   {
    "rcept_no": "20261215000360",
