@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-12-15T15:39+09:00",
+ "updated_at": "2026-12-15T15:53+09:00",
  "events": [
+  {
+   "rcept_no": "20261215000241",
+   "rcept_dt": "20261215",
+   "first_seen": "2026-12-15T15:53+09:00",
+   "type": "rights",
+   "corp_name": "비비안",
+   "corp_code": "00107677",
+   "stock_code": "002070",
+   "market": "KOSPI",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "비비안",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000241"
+  },
   {
    "rcept_no": "20261215000237",
    "rcept_dt": "20261215",
@@ -17,6 +34,25 @@
    "flags": [],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000237"
+  },
+  {
+   "rcept_no": "20261215000234",
+   "rcept_dt": "20261215",
+   "first_seen": "2026-12-15T15:53+09:00",
+   "type": "merge",
+   "corp_name": "에이피알",
+   "corp_code": "01190568",
+   "stock_code": "278470",
+   "market": "KOSPI",
+   "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
+   "filer": "에이피알",
+   "amended": true,
+   "krx": false,
+   "flags": [
+    "합병"
+   ],
+   "appraisal": "?",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000234"
   },
   {
    "rcept_no": "20261215000210",
