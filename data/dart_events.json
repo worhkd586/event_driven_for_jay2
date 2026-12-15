@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-12-14T17:46+09:00",
+ "updated_at": "2026-12-15T10:09+09:00",
  "events": [
+  {
+   "rcept_no": "20261215000044",
+   "rcept_dt": "20261215",
+   "first_seen": "2026-12-15T10:09+09:00",
+   "type": "tender",
+   "corp_name": "에스텍",
+   "corp_code": "00306719",
+   "stock_code": "069510",
+   "market": "KOSDAQ",
+   "report_nm": "공개매수결과보고서",
+   "filer": "에프에프이케이",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000044"
+  },
   {
    "rcept_no": "20261214000468",
    "rcept_dt": "20261214",
