@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-12-15T15:13+09:00",
+ "updated_at": "2026-12-15T15:39+09:00",
  "events": [
+  {
+   "rcept_no": "20261215000237",
+   "rcept_dt": "20261215",
+   "first_seen": "2026-12-15T15:39+09:00",
+   "type": "rights",
+   "corp_name": "엑셀세라퓨틱스",
+   "corp_code": "01492217",
+   "stock_code": "373110",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "엑셀세라퓨틱스",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000237"
+  },
   {
    "rcept_no": "20261215000210",
    "rcept_dt": "20261215",
