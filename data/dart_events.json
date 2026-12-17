@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T17:36+09:00",
+ "updated_at": "2026-12-17T18:03+09:00",
  "events": [
   {
    "rcept_no": "20261217900474",
@@ -19,6 +19,77 @@
    ],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900474"
+  },
+  {
+   "rcept_no": "20261217000593",
+   "rcept_dt": "20261217",
+   "first_seen": "2026-12-17T18:03+09:00",
+   "type": "rights",
+   "corp_name": "엣지파운드리",
+   "corp_code": "00766106",
+   "stock_code": "105550",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "엣지파운드리",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000593"
+  },
+  {
+   "rcept_no": "20261217000592",
+   "rcept_dt": "20261217",
+   "first_seen": "2026-12-17T18:03+09:00",
+   "type": "exchange",
+   "corp_name": "SK",
+   "corp_code": "00181712",
+   "stock_code": "034730",
+   "market": "KOSPI",
+   "report_nm": "[기재정정]주요사항보고서(주식교환ㆍ이전결정)",
+   "filer": "SK",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "Y",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000592"
+  },
+  {
+   "rcept_no": "20261217000591",
+   "rcept_dt": "20261217",
+   "first_seen": "2026-12-17T18:03+09:00",
+   "type": "merge",
+   "corp_name": "네오위즈",
+   "corp_code": "00628860",
+   "stock_code": "095660",
+   "market": "KOSDAQ",
+   "report_nm": "[첨부정정]주요사항보고서(회사합병결정)",
+   "filer": "네오위즈",
+   "amended": true,
+   "krx": false,
+   "flags": [
+    "합병",
+    "소규모합병"
+   ],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000591"
+  },
+  {
+   "rcept_no": "20261217000589",
+   "rcept_dt": "20261217",
+   "first_seen": "2026-12-17T18:03+09:00",
+   "type": "rights",
+   "corp_name": "폴라리스AI파마",
+   "corp_code": "00463342",
+   "stock_code": "041910",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "폴라리스AI파마",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000589"
   },
   {
    "rcept_no": "20261217000574",
