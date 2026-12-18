@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-18T13:17+09:00",
+ "updated_at": "2026-12-18T14:23+09:00",
  "events": [
+  {
+   "rcept_no": "20261218000127",
+   "rcept_dt": "20261218",
+   "first_seen": "2026-12-18T14:23+09:00",
+   "type": "merge",
+   "corp_name": "현대지에프홀딩스",
+   "corp_code": "00105280",
+   "stock_code": "005440",
+   "market": "KOSPI",
+   "report_nm": "주요사항보고서(회사합병결정)",
+   "filer": "현대지에프홀딩스",
+   "amended": false,
+   "krx": false,
+   "flags": [
+    "합병",
+    "소규모합병"
+   ],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000127"
+  },
   {
    "rcept_no": "20261218000124",
    "rcept_dt": "20261218",
