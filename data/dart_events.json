@@ -1,6 +1,40 @@
 {
- "updated_at": "2026-12-18T16:55+09:00",
+ "updated_at": "2026-12-18T17:24+09:00",
  "events": [
+  {
+   "rcept_no": "20261218000412",
+   "rcept_dt": "20261218",
+   "first_seen": "2026-12-18T17:24+09:00",
+   "type": "rights",
+   "corp_name": "뷰티스킨",
+   "corp_code": "01147487",
+   "stock_code": "406820",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "뷰티스킨",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000412"
+  },
+  {
+   "rcept_no": "20261218000405",
+   "rcept_dt": "20261218",
+   "first_seen": "2026-12-18T17:24+09:00",
+   "type": "rights",
+   "corp_name": "아미코젠",
+   "corp_code": "00545734",
+   "stock_code": "092040",
+   "market": "KOSDAQ",
+   "report_nm": "[첨부정정]주요사항보고서(유상증자결정)",
+   "filer": "아미코젠",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000405"
+  },
   {
    "rcept_no": "20261218000402",
    "rcept_dt": "20261218",
@@ -17,6 +51,23 @@
    "flags": [],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000402"
+  },
+  {
+   "rcept_no": "20261218000399",
+   "rcept_dt": "20261218",
+   "first_seen": "2026-12-18T17:24+09:00",
+   "type": "rights",
+   "corp_name": "비트맥스",
+   "corp_code": "01409095",
+   "stock_code": "377030",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "비트맥스",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000399"
   },
   {
    "rcept_no": "20261218000377",
