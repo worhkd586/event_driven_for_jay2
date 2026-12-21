@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-12-22T00:13+09:00",
+ "updated_at": "2026-12-22T07:42+09:00",
  "events": [
+  {
+   "rcept_no": "20261222000001",
+   "rcept_dt": "20261222",
+   "first_seen": "2026-12-22T07:42+09:00",
+   "type": "rights",
+   "corp_name": "이화공영",
+   "corp_code": "00145668",
+   "stock_code": "001840",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "이화공영",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000001"
+  },
   {
    "rcept_no": "20261221900868",
    "rcept_dt": "20261221",
