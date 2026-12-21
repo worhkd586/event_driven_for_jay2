@@ -1,6 +1,25 @@
 {
- "updated_at": "2026-12-21T17:02+09:00",
+ "updated_at": "2026-12-21T18:41+09:00",
  "events": [
+  {
+   "rcept_no": "20261221000378",
+   "rcept_dt": "20261221",
+   "first_seen": "2026-12-21T18:41+09:00",
+   "type": "transfer",
+   "corp_name": "아티스트컴퍼니",
+   "corp_code": "01116502",
+   "stock_code": "321820",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(영업양도결정)",
+   "filer": "아티스트컴퍼니",
+   "amended": true,
+   "krx": false,
+   "flags": [
+    "영업양도"
+   ],
+   "appraisal": "Y",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000378"
+  },
   {
    "rcept_no": "20261221000285",
    "rcept_dt": "20261221",
