@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-12-21T16:07+09:00",
+ "updated_at": "2026-12-21T16:34+09:00",
  "events": [
+  {
+   "rcept_no": "20261221000255",
+   "rcept_dt": "20261221",
+   "first_seen": "2026-12-21T16:34+09:00",
+   "type": "rights",
+   "corp_name": "엔젠바이오",
+   "corp_code": "01397903",
+   "stock_code": "354200",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "엔젠바이오",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000255"
+  },
   {
    "rcept_no": "20261221000224",
    "rcept_dt": "20261221",
@@ -17,6 +34,23 @@
    "flags": [],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000224"
+  },
+  {
+   "rcept_no": "20261221000210",
+   "rcept_dt": "20261221",
+   "first_seen": "2026-12-21T16:34+09:00",
+   "type": "rights",
+   "corp_name": "씨메스로보틱스",
+   "corp_code": "01588189",
+   "stock_code": "475400",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "씨메스로보틱스",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000210"
   },
   {
    "rcept_no": "20261221000192",
