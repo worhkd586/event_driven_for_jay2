@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-12-23T00:12+09:00",
+ "updated_at": "2026-12-23T07:41+09:00",
  "events": [
+  {
+   "rcept_no": "20261223000002",
+   "rcept_dt": "20261223",
+   "first_seen": "2026-12-23T07:41+09:00",
+   "type": "tender",
+   "corp_name": "메타바이오메드",
+   "corp_code": "00317681",
+   "stock_code": "059210",
+   "market": "KOSDAQ",
+   "report_nm": "공개매수결과보고서",
+   "filer": "지투지바이오",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000002"
+  },
   {
    "rcept_no": "20261222900896",
    "rcept_dt": "20261222",
