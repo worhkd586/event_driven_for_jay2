@@ -1,6 +1,42 @@
 {
- "updated_at": "2026-12-22T17:44+09:00",
+ "updated_at": "2026-12-22T17:57+09:00",
  "events": [
+  {
+   "rcept_no": "20261222900896",
+   "rcept_dt": "20261222",
+   "first_seen": "2026-12-22T17:57+09:00",
+   "type": "cancel",
+   "corp_name": "아이에이",
+   "corp_code": "00252269",
+   "stock_code": "038880",
+   "market": "KOSDAQ",
+   "report_nm": "기타주요경영사항              (주주배정 유상증자 결정 철회)",
+   "filer": "아이에이",
+   "amended": false,
+   "krx": true,
+   "flags": [
+    "rights"
+   ],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900896"
+  },
+  {
+   "rcept_no": "20261222000642",
+   "rcept_dt": "20261222",
+   "first_seen": "2026-12-22T17:57+09:00",
+   "type": "rights",
+   "corp_name": "아이에이",
+   "corp_code": "00252269",
+   "stock_code": "038880",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "아이에이",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000642"
+  },
   {
    "rcept_no": "20261222000621",
    "rcept_dt": "20261222",
