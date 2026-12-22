@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-22T08:22+09:00",
+ "updated_at": "2026-12-22T13:29+09:00",
  "events": [
+  {
+   "rcept_no": "20261222000175",
+   "rcept_dt": "20261222",
+   "first_seen": "2026-12-22T13:29+09:00",
+   "type": "merge",
+   "corp_name": "DH오토넥스",
+   "corp_code": "00126089",
+   "stock_code": "000300",
+   "market": "KOSPI",
+   "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
+   "filer": "DH오토넥스",
+   "amended": true,
+   "krx": false,
+   "flags": [
+    "합병",
+    "소규모합병"
+   ],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000175"
+  },
   {
    "rcept_no": "20261222000003",
    "rcept_dt": "20261222",
