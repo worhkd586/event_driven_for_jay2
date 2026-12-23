@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-23T15:36+09:00",
+ "updated_at": "2026-12-23T15:49+09:00",
  "events": [
+  {
+   "rcept_no": "20261223000452",
+   "rcept_dt": "20261223",
+   "first_seen": "2026-12-23T15:49+09:00",
+   "type": "merge",
+   "corp_name": "네오위즈",
+   "corp_code": "00628860",
+   "stock_code": "095660",
+   "market": "KOSDAQ",
+   "report_nm": "[첨부정정]주요사항보고서(회사합병결정)",
+   "filer": "네오위즈",
+   "amended": true,
+   "krx": false,
+   "flags": [
+    "합병",
+    "소규모합병"
+   ],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000452"
+  },
   {
    "rcept_no": "20261223000444",
    "rcept_dt": "20261223",
@@ -17,6 +37,23 @@
    "flags": [],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000444"
+  },
+  {
+   "rcept_no": "20261223000440",
+   "rcept_dt": "20261223",
+   "first_seen": "2026-12-23T15:49+09:00",
+   "type": "rights",
+   "corp_name": "다보링크",
+   "corp_code": "01416642",
+   "stock_code": "340360",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "다보링크",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000440"
   },
   {
    "rcept_no": "20261223000426",
