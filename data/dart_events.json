@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T17:29+09:00",
+ "updated_at": "2026-12-24T00:13+09:00",
  "events": [
   {
    "rcept_no": "20261223900478",
@@ -19,6 +19,23 @@
    ],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900478"
+  },
+  {
+   "rcept_no": "20261223000794",
+   "rcept_dt": "20261224",
+   "first_seen": "2026-12-24T00:13+09:00",
+   "type": "rights",
+   "corp_name": "이엠앤아이",
+   "corp_code": "00475718",
+   "stock_code": "083470",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "이엠앤아이",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000794"
   },
   {
    "rcept_no": "20261223000739",
@@ -19975,91 +19992,6 @@
    ],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260826000085"
-  },
-  {
-   "rcept_no": "20260825000430",
-   "rcept_dt": "20260825",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "rights",
-   "corp_name": "엑시온그룹",
-   "corp_code": "00426068",
-   "stock_code": "069920",
-   "market": "KOSDAQ",
-   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-   "filer": "엑시온그룹",
-   "amended": true,
-   "flags": [],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260825000430"
-  },
-  {
-   "rcept_no": "20260825000424",
-   "rcept_dt": "20260825",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "merge",
-   "corp_name": "SK이노베이션",
-   "corp_code": "00631518",
-   "stock_code": "096770",
-   "market": "KOSPI",
-   "report_nm": "주요사항보고서(회사합병결정)",
-   "filer": "SK이노베이션",
-   "amended": false,
-   "flags": [
-    "합병",
-    "소규모합병"
-   ],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260825000424"
-  },
-  {
-   "rcept_no": "20260825000420",
-   "rcept_dt": "20260825",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "merge",
-   "corp_name": "SK아이이테크놀로지",
-   "corp_code": "01386916",
-   "stock_code": "361610",
-   "market": "KOSPI",
-   "report_nm": "주요사항보고서(회사합병결정)",
-   "filer": "SK아이이테크놀로지",
-   "amended": false,
-   "flags": [
-    "합병"
-   ],
-   "appraisal": "Y",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260825000420"
-  },
-  {
-   "rcept_no": "20260825000345",
-   "rcept_dt": "20260825",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "rights",
-   "corp_name": "넥사다이내믹스",
-   "corp_code": "01440153",
-   "stock_code": "351320",
-   "market": "KOSDAQ",
-   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-   "filer": "넥사다이내믹스",
-   "amended": true,
-   "flags": [],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260825000345"
-  },
-  {
-   "rcept_no": "20260825000309",
-   "rcept_dt": "20260825",
-   "first_seen": "2026-10-19T14:41+09:00",
-   "type": "rights",
-   "corp_name": "다보링크",
-   "corp_code": "01416642",
-   "stock_code": "340360",
-   "market": "KOSDAQ",
-   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-   "filer": "다보링크",
-   "amended": true,
-   "flags": [],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260825000309"
   }
  ]
 }
