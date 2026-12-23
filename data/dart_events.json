@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T16:32+09:00",
+ "updated_at": "2026-12-23T17:00+09:00",
  "events": [
   {
    "rcept_no": "20261223900478",
@@ -19,6 +19,40 @@
    ],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900478"
+  },
+  {
+   "rcept_no": "20261223000698",
+   "rcept_dt": "20261223",
+   "first_seen": "2026-12-23T17:00+09:00",
+   "type": "rights",
+   "corp_name": "태영건설",
+   "corp_code": "00153861",
+   "stock_code": "009410",
+   "market": "KOSPI",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "태영건설",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000698"
+  },
+  {
+   "rcept_no": "20261223000665",
+   "rcept_dt": "20261223",
+   "first_seen": "2026-12-23T17:00+09:00",
+   "type": "rights",
+   "corp_name": "아인스팩씨엔에스",
+   "corp_code": "01043853",
+   "stock_code": "206400",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "아인스팩씨엔에스",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000665"
   },
   {
    "rcept_no": "20261223000622",
