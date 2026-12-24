@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T16:43+09:00",
+ "updated_at": "2026-12-24T16:57+09:00",
  "events": [
   {
    "rcept_no": "20261224900352",
@@ -38,44 +38,6 @@
    ],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900304"
-  },
-  {
-   "rcept_no": "20261224000530",
-   "rcept_dt": "20261224",
-   "first_seen": "2026-12-24T16:43+09:00",
-   "type": "bw",
-   "corp_name": "삼천당제약",
-   "corp_code": "00128546",
-   "stock_code": "000250",
-   "market": "KOSDAQ",
-   "report_nm": "주요사항보고서(신주인수권부사채권발행결정)",
-   "filer": "삼천당제약",
-   "amended": false,
-   "krx": false,
-   "flags": [
-    "발행방법 확인 필요"
-   ],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000530"
-  },
-  {
-   "rcept_no": "20261224000523",
-   "rcept_dt": "20261224",
-   "first_seen": "2026-12-24T16:43+09:00",
-   "type": "bw",
-   "corp_name": "삼천당제약",
-   "corp_code": "00128546",
-   "stock_code": "000250",
-   "market": "KOSDAQ",
-   "report_nm": "주요사항보고서(신주인수권부사채권발행결정)",
-   "filer": "삼천당제약",
-   "amended": false,
-   "krx": false,
-   "flags": [
-    "발행방법 확인 필요"
-   ],
-   "appraisal": "N",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000523"
   },
   {
    "rcept_no": "20261224000480",
