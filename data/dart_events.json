@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T16:42+09:00",
+ "updated_at": "2026-12-28T17:09+09:00",
  "events": [
   {
    "rcept_no": "20261228900221",
@@ -19,6 +19,57 @@
    ],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900221"
+  },
+  {
+   "rcept_no": "20261228000512",
+   "rcept_dt": "20261228",
+   "first_seen": "2026-12-28T17:09+09:00",
+   "type": "rights",
+   "corp_name": "광진실업",
+   "corp_code": "00104120",
+   "stock_code": "026910",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "광진실업",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000512"
+  },
+  {
+   "rcept_no": "20261228000505",
+   "rcept_dt": "20261228",
+   "first_seen": "2026-12-28T17:09+09:00",
+   "type": "rights",
+   "corp_name": "블루산업개발",
+   "corp_code": "00141404",
+   "stock_code": "006740",
+   "market": "KOSPI",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "블루산업개발",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000505"
+  },
+  {
+   "rcept_no": "20261228000500",
+   "rcept_dt": "20261228",
+   "first_seen": "2026-12-28T17:09+09:00",
+   "type": "rights",
+   "corp_name": "광진실업",
+   "corp_code": "00104120",
+   "stock_code": "026910",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "광진실업",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000500"
   },
   {
    "rcept_no": "20261228000452",
