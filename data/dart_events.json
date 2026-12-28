@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T13:20+09:00",
+ "updated_at": "2026-12-28T13:41+09:00",
  "events": [
   {
    "rcept_no": "20261228900221",
@@ -19,6 +19,23 @@
    ],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900221"
+  },
+  {
+   "rcept_no": "20261228000206",
+   "rcept_dt": "20261228",
+   "first_seen": "2026-12-28T13:41+09:00",
+   "type": "bonus",
+   "corp_name": "오늘이엔엠",
+   "corp_code": "00623184",
+   "stock_code": "192410",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(무상증자결정)",
+   "filer": "오늘이엔엠",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000206"
   },
   {
    "rcept_no": "20261224900352",
