@@ -1,6 +1,25 @@
 {
- "updated_at": "2026-12-29T16:38+09:00",
+ "updated_at": "2026-12-29T16:53+09:00",
  "events": [
+  {
+   "rcept_no": "20261229900832",
+   "rcept_dt": "20261229",
+   "first_seen": "2026-12-29T16:53+09:00",
+   "type": "merge",
+   "corp_name": "원",
+   "corp_code": "01042429",
+   "stock_code": "205500",
+   "market": "KOSDAQ",
+   "report_nm": "최대주주변경을수반하는주식양수도계약체결",
+   "filer": "원",
+   "amended": false,
+   "krx": true,
+   "flags": [
+    "경영권 양수도"
+   ],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900832"
+  },
   {
    "rcept_no": "20261229900460",
    "rcept_dt": "20261229",
@@ -34,9 +53,10 @@
    "amended": true,
    "krx": false,
    "flags": [
-    "합병"
+    "합병",
+    "소규모합병"
    ],
-   "appraisal": "?",
+   "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000637"
   },
   {
@@ -55,6 +75,25 @@
    "flags": [],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000635"
+  },
+  {
+   "rcept_no": "20261229000625",
+   "rcept_dt": "20261229",
+   "first_seen": "2026-12-29T16:53+09:00",
+   "type": "merge",
+   "corp_name": "강원에너지",
+   "corp_code": "00100601",
+   "stock_code": "114190",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(회사합병결정)",
+   "filer": "강원에너지",
+   "amended": false,
+   "krx": false,
+   "flags": [
+    "합병"
+   ],
+   "appraisal": "?",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000625"
   },
   {
    "rcept_no": "20261229000564",
