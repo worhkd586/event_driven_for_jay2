@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T16:48+09:00",
+ "updated_at": "2026-12-30T17:02+09:00",
  "events": [
   {
    "rcept_no": "20261230900651",
@@ -19,6 +19,23 @@
    ],
    "appraisal": "N",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900651"
+  },
+  {
+   "rcept_no": "20261230000921",
+   "rcept_dt": "20261230",
+   "first_seen": "2026-12-30T17:02+09:00",
+   "type": "rights",
+   "corp_name": "셀피글로벌",
+   "corp_code": "00308896",
+   "stock_code": "068940",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "셀피글로벌",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000921"
   },
   {
    "rcept_no": "20261230000881",
