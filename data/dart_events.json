@@ -1,6 +1,25 @@
 {
- "updated_at": "2026-12-30T15:36+09:00",
+ "updated_at": "2026-12-30T15:51+09:00",
  "events": [
+  {
+   "rcept_no": "20261230900651",
+   "rcept_dt": "20261230",
+   "first_seen": "2026-12-30T15:51+09:00",
+   "type": "merge",
+   "corp_name": "위메이드",
+   "corp_code": "00444329",
+   "stock_code": "112040",
+   "market": "KOSDAQ",
+   "report_nm": "[기재정정]최대주주변경을수반하는주식양수도계약체결",
+   "filer": "위메이드",
+   "amended": true,
+   "krx": true,
+   "flags": [
+    "경영권 양수도"
+   ],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900651"
+  },
   {
    "rcept_no": "20261230000615",
    "rcept_dt": "20261230",
