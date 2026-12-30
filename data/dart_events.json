@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-12-30T14:09+09:00",
+ "updated_at": "2026-12-30T15:36+09:00",
  "events": [
+  {
+   "rcept_no": "20261230000615",
+   "rcept_dt": "20261230",
+   "first_seen": "2026-12-30T15:36+09:00",
+   "type": "rights",
+   "corp_name": "위닉스",
+   "corp_code": "00293886",
+   "stock_code": "044340",
+   "market": "KOSDAQ",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "filer": "위닉스",
+   "amended": false,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000615"
+  },
   {
    "rcept_no": "20261230000473",
    "rcept_dt": "20261230",
