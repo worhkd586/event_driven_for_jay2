@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-12-31T15:41+09:00",
+ "updated_at": "2026-12-31T16:10+09:00",
  "events": [
+  {
+   "rcept_no": "20261231000497",
+   "rcept_dt": "20261231",
+   "first_seen": "2026-12-31T16:10+09:00",
+   "type": "rights",
+   "corp_name": "금양",
+   "corp_code": "00106119",
+   "stock_code": "001570",
+   "market": "KOSPI",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "금양",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000497"
+  },
   {
    "rcept_no": "20261231000462",
    "rcept_dt": "20261231",
