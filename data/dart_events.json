@@ -1,6 +1,80 @@
 {
- "updated_at": "2026-12-31T11:36+09:00",
+ "updated_at": "2026-12-31T14:46+09:00",
  "events": [
+  {
+   "rcept_no": "20261231000371",
+   "rcept_dt": "20261231",
+   "first_seen": "2026-12-31T14:46+09:00",
+   "type": "rights",
+   "corp_name": "프리티",
+   "corp_code": "00122825",
+   "stock_code": "006490",
+   "market": "KOSPI",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "filer": "프리티",
+   "amended": true,
+   "krx": false,
+   "flags": [],
+   "appraisal": "N",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000371"
+  },
+  {
+   "rcept_no": "20261231000349",
+   "rcept_dt": "20261231",
+   "first_seen": "2026-12-31T14:46+09:00",
+   "type": "merge",
+   "corp_name": "샘표",
+   "corp_code": "00130091",
+   "stock_code": "007540",
+   "market": "KOSPI",
+   "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
+   "filer": "샘표",
+   "amended": true,
+   "krx": false,
+   "flags": [
+    "합병"
+   ],
+   "appraisal": "Y",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000349"
+  },
+  {
+   "rcept_no": "20261231000344",
+   "rcept_dt": "20261231",
+   "first_seen": "2026-12-31T14:46+09:00",
+   "type": "merge",
+   "corp_name": "샘표식품",
+   "corp_code": "01167056",
+   "stock_code": "248170",
+   "market": "KOSPI",
+   "report_nm": "[첨부정정]주요사항보고서(회사합병결정)",
+   "filer": "샘표식품",
+   "amended": true,
+   "krx": false,
+   "flags": [
+    "합병"
+   ],
+   "appraisal": "Y",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000344"
+  },
+  {
+   "rcept_no": "20261231000334",
+   "rcept_dt": "20261231",
+   "first_seen": "2026-12-31T14:46+09:00",
+   "type": "merge",
+   "corp_name": "샘표식품",
+   "corp_code": "01167056",
+   "stock_code": "248170",
+   "market": "KOSPI",
+   "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
+   "filer": "샘표식품",
+   "amended": true,
+   "krx": false,
+   "flags": [
+    "합병"
+   ],
+   "appraisal": "Y",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000334"
+  },
   {
    "rcept_no": "20261231000184",
    "rcept_dt": "20261231",
